@@ -1,0 +1,23 @@
+info:
+  name: Documetn setState problem
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: "{{baseUrl}}/document/setState"
+  body:
+    type: json
+    data: |-
+      {
+          "oid": "{{oid}}",
+          "state": "problem",
+          "description": "ne"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

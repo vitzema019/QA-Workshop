@@ -1,0 +1,23 @@
+info:
+  name: Documetn setState warning
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{baseUrl}}/document/setState"
+  body:
+    type: json
+    data: |-
+      {
+          "oid": "{{oid}}",
+          "state": "warning",
+          "description": "ne"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

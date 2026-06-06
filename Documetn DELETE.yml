@@ -1,0 +1,21 @@
+info:
+  name: Documetn DELETE
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/document/moveToTrashByOid"
+  body:
+    type: json
+    data: |-
+      {
+          "oid": "{{oid}}"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

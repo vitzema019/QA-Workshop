@@ -1,0 +1,22 @@
+info:
+  name: Documetn setFinalState closed
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: "{{baseUrl}}/document/setFinalState"
+  body:
+    type: json
+    data: |-
+      {
+          "oid": "{{oid}}",
+          "state": "closed"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

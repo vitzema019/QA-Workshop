@@ -1,0 +1,23 @@
+info:
+  name: Documetn UPDATE
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/document/update"
+  body:
+    type: json
+    data: |-
+      {
+          "oid": "{{oid}}",
+          "name": "Test Api123",
+          "description": "Popis test321"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

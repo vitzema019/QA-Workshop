@@ -1,0 +1,14 @@
+name: Enviroments
+variables:
+  - name: baseUrl
+    value: https://{{gateway}}/uu-managementkit-maing02/{{awid}}
+  - name: gateway
+    value: uuapp.plus4u.net
+  - name: awid
+    value: 38744216cb324edca986789798259ba9
+  - name: folderId
+    value: 6996fb4bf54227ea201552eb
+  - name: responsibleRoleId
+    value: 6666c0e41b29dd0033890b6c
+  - name: oid
+    value: 6a23d08d0d98219192f591e3

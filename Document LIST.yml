@@ -1,0 +1,19 @@
+info:
+  name: Document LIST
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/document/get?oid={{oid}}"
+  params:
+    - name: oid
+      value: "{{oid}}"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

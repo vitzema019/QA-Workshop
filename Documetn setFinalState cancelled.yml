@@ -1,0 +1,22 @@
+info:
+  name: Documetn setFinalState cancelled
+  type: http
+  seq: 11
+
+http:
+  method: POST
+  url: "{{baseUrl}}/document/setFinalState"
+  body:
+    type: json
+    data: |-
+      {
+          "oid": "{{oid}}",
+          "state": "cancelled"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

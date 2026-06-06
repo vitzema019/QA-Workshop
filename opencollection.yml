@@ -1,0 +1,26 @@
+opencollection: 1.0.0
+
+info:
+  name: QA Workshop
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  auth:
+    type: bearer
+    token: eyJraWQiOiI4YmI0ZjY4MDE3ZGM0NzE3YTk2ZWIyZTdkMGJlOWIxMmU1NDM5NzZmOGNkZDRjN2JiMDkyOTVhMmNiNGE1OTEiLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiI2NjVmNzY4YjA4ZTU1NjVjMzFiYTA1YmYiLCJ1dWlkZW50aXR5IjoiNjEyMy0yODUtMSIsImNsaWVudF91cmkiOiJ1cm46dXVvaWRjY2xpZW50OnV1LWlkZW50aXR5bWFuYWdlbWVudC1tYWluZzAxLzZkN2MzMTdhZmM5OTQ0NTViMjk0OGE5NzYzNDYyYmVlLWE5YjEwNWFmZjI3NDQ3NzFiZTRkYWE4MzYxOTU0Njc3IiwiYXV0aF9pZCI6IjYyd0Z6ZG9lYkR5ZjBQaHVqal9HYmJSRTJ4VXRLV01PQ01zSXNfQldtdU0iLCJjbGllbnRfdXVhcHBrZXkiOiJ1dS1pZGVudGl0eW1hbmFnZW1lbnQtbWFpbmcwMS82ZDdjMzE3YWZjOTk0NDU1YjI5NDhhOTc2MzQ2MmJlZS1hOWIxMDVhZmYyNzQ0NzcxYmU0ZGFhODM2MTk1NDY3NyIsImNsaWVudF9hY3IiOiJsb3ciLCJhbXIiOlsidXVJZGVudGl0eVBhc3N3b3JkQXV0aE5SZWFsbSIsIm1vYmlsZUtleUF1dGhOUmVhbG0iXSwiaXNzIjoiaHR0cHM6Ly91dWlkZW50aXR5LnBsdXM0dS5uZXQvdXUtb2lkYy1tYWluZzAyL2JiOTc3YTk5ZjRjYzRjMzdhMmFmY2UzZmQ1OTlkMGE3L29pZGMiLCJjbGllbnRfdXVpZGVudGl0eV90eXBlIjoidXVBd2lkRWUiLCJub25jZSI6ImQzN2gwc3RicThjIiwiY2xpZW50X3V1aWRlbnRpdHkiOiIzMTk2LTMyODctMTc5MC0xIiwiYWNyIjoiaGlnaCIsImF1ZCI6WyJhOWIxMDVhZmYyNzQ0NzcxYmU0ZGFhODM2MTk1NDY3NyIsImh0dHBzOi8vIl0sImNsaWVudF91dWlkZW50aXR5X25hbWUiOiJ1dUlkZW50aXR5TWFuYWdlbWVudCIsIm5iZiI6MTc4MDczNTEzMSwidXVpZGVudGl0eV90eXBlIjoidXVQZXJzb24iLCJhdXRoX3RpbWUiOjE3ODA3Mjk4NTcsIm5hbWUiOiJWw610IFplbWFuIiwiZXhwIjoxNzgwNzM2OTMxLCJpYXQiOjE3ODA3MzUxMzEsImp0aSI6IjljNWZkOGY2ZTU0MzQ1YmI5ZTdjYTJjM2FjZDg2ZTNlIn0.k7JxTZfkK8LMw919KBFbiJ5KZxhVUp0KgLeqOcAfMjqf-iVTJC3Wd6Zt2lmRLZyfbpvMWhb8qM64JkqzUvxKwnFVrCiRvJoZEOpRLXTKM9PfO1BmYjj-ZKfslkyzbn8jWG2mRcTND7zqOjfZxk1JAlJDscw3Dqwgt7Jkmv7QPyPkZfs6SwOFsZq---67e3KeAJ0Pp2s1izBx3zQ0QhQcFWvGnYHoyPU4UC-T4xtXxjHlKtCtNn-0tLi5xq7pXXnPbyAT5iI23USjiDkmjX9VT-CAmpZvdiojtnUDhZgWGfz-E-_-gmMVz_seP2OJv7mrsGeHroITymGkEDvXwJdofA
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git
